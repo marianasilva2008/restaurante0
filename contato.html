@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - Restaurante Azul</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+body { background: linear-gradient(to bottom, #a0d4ff, #50b0ff); color:#03396c; line-height:1.6; }
+header { background-color:#005b96; color:#fff; padding:15px 0; position:sticky; top:0; z-index:100; }
+header nav { display:flex; justify-content:center; gap:30px; flex-wrap:wrap; }
+header nav a { color:#fff; text-decoration:none; font-weight:bold; transition:0.3s; }
+header nav a:hover { color:#87cefa; }
+section { padding:60px 20px; text-align:center; }
+h1,h2 { margin-bottom:20px; }
+p { max-width:700px; margin:0 auto 20px auto; }
+input,textarea { width:100%; padding:8px; margin:5px 0; border-radius:5px; border:1px solid #03396c; }
+.button { display:inline-block; padding:10px 25px; margin-top:10px; background-color:#03396c; color:#fff; border:none; border-radius:25px; cursor:pointer; transition:0.3s; }
+.button:hover { background-color:#005b96; }
+.fade-in { opacity:0; animation: fadeIn 1.5s forwards; }
+@keyframes fadeIn { to { opacity:1; } }
+footer { background-color:#011f4b; color:#fff; padding:20px; text-align:center; }
+@media (max-width:768px){ header nav { flex-direction:column; gap:15px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<section class="fade-in">
+  <h1>Contato</h1>
+  <p>Entre em contato conosco para dúvidas, sugestões ou pedidos especiais.</p>
+  <form style="max-width:400px;margin:0 auto;text-align:left;">
+    <label>Nome:</label><br>
+    <input type="text" name="nome"><br>
+    <label>Email:</label><br>
+    <input type="email" name="email"><br>
+    <label>Mensagem:</label><br>
+    <textarea name="mensagem"></textarea><br>
+    <button class="button" type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Restaurante Azul. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

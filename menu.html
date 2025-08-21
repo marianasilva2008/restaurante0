@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Restaurante Azul</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+body { background: linear-gradient(to bottom, #d0e7ff, #a0d4ff); color:#03396c; line-height:1.6; }
+header { background-color:#005b96; color:#fff; padding:15px 0; position:sticky; top:0; z-index:100; }
+header nav { display:flex; justify-content:center; gap:30px; flex-wrap:wrap; }
+header nav a { color:#fff; text-decoration:none; font-weight:bold; transition:0.3s; }
+header nav a:hover { color:#87cefa; }
+section { padding:60px 20px; text-align:center; }
+h1,h2 { margin-bottom:20px; }
+p { max-width:700px; margin:0 auto 20px auto; }
+
+/* Container de imagens */
+.img-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:20px;
+  margin-bottom:40px;
+}
+
+.img-container img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius:10px;
+  transition: transform 0.3s ease;
+}
+
+.img-container img:hover {
+  transform: scale(1.05);
+}
+
+.fade-in { opacity:0; animation: fadeIn 1.5s forwards; }
+@keyframes fadeIn { to { opacity:1; } }
+
+footer { background-color:#011f4b; color:#fff; padding:20px; text-align:center; }
+
+@media (max-width:768px){
+  header nav { flex-direction:column; gap:15px; }
+  .img-container img { width: 90%; height:auto; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<section class="fade-in">
+  <h1>Nosso Menu</h1>
+  <p>Explore pratos deliciosos da nossa cozinha azul.</p>
+  <div class="img-container">
+    <img src="img/menu.jpg" alt="Menu de pratos">
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Pratos Principais</h2>
+  <p>Massas, peixes e pratos veganos preparados com muito amor.</p>
+  <div class="img-container">
+    <img src="img/macarrao1.webp" alt="Macarrão">
+    <img src="img/peixe1.jpg" alt="Peixe">
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Sobremesas</h2>
+  <p>Delícias doces que combinam perfeitamente com sua refeição.</p>
+  <div class="img-container">
+    <img src="img/sobre.jpg" alt="Sobremesa 1">
+    <img src="img/messa.jpg" alt="Sobremesa 2">
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Restaurante Azul. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
